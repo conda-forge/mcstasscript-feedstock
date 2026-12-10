@@ -1,4 +1,4 @@
-{% set version = "0.0.97" %}
+{% set version = "0.0.98" %}
 
 package:
   name: mcstasscript
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/m/mcstasscript/mcstasscript-{{ version }}.tar.gz
-  sha256: 548f253328ecfd9d618cbc857a2db80ce910a43841d616086a386e9ae6ea1c11
+  sha256: a151941c4e4a6bc17ffc308bec86db1d6412e5aa878ce6ca859f1b739c50f1ff
 
 build:
   noarch: python
